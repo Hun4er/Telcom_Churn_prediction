@@ -30,7 +30,7 @@ This project:
 -   Joblib
 -   Streamlit
 -   Plotly
--   Jupyter Notebook
+
 
 ## Project Structure
 
@@ -38,7 +38,7 @@ This project:
 Customer Churn Prediction/
 │
 ├── churn_app.py
-├── customer_churn(1).ipynb
+├── customer_churn.ipynb
 ├── customer_churn_model.pkl
 ├── churn_encoders.pkl
 └── README.md
